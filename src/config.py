@@ -13,13 +13,13 @@ EMBEDDING_MODEL = "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2"
 
 # LLM : fournisseur et modèle configurables via les variables d'environnement
 # LLM_PROVIDER (anthropic | openai | ollama) et LLM_MODEL.
-LLM_PROVIDER = os.getenv("LLM_PROVIDER", "anthropic")
-LLM_MODEL = os.getenv("LLM_MODEL", "claude-sonnet-4-6")
+LLM_PROVIDER = os.getenv("LLM_PROVIDER", "ollama")
+LLM_MODEL = os.getenv("LLM_MODEL", "llama3.1:8b")
 LLM_TEMPERATURE = 0.0
 
 # --- Paramètres RAG ---
 CHUNK_SIZE = 500
 CHUNK_OVERLAP = 80
 TOP_K = 3                 # nombre de documents récupérés par recherche
-RELEVANCE_THRESHOLD = 0.30  # seuil de pertinence (distance cosinus inversée)
+RELEVANCE_THRESHOLD = 0.10  # seuil de pertinence (scores Chroma souvent bas/négatifs)
 MAX_AGENT_STEPS = 6        # garde-fou contre les boucles infinies
