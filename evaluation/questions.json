@@ -1,0 +1,23 @@
+[
+  {"type": "simple", "question": "Quelle est la meilleure période pour visiter Marrakech ?"},
+  {"type": "simple", "question": "Quelle est la monnaie officielle du Maroc ?"},
+  {"type": "simple", "question": "Pourquoi Chefchaouen est-elle surnommée la perle bleue ?"},
+  {"type": "simple", "question": "Quelle est l'altitude du Jebel Toubkal ?"},
+  {"type": "simple", "question": "Qu'est-ce que la place Jemaa el-Fna ?"},
+  {"type": "simple", "question": "Quels sont les plats emblématiques de la cuisine marocaine ?"},
+  {"type": "simple", "question": "Où se trouvent les dunes de l'Erg Chebbi ?"},
+  {"type": "simple", "question": "Quelle est la plus ancienne université du monde encore en activité ?"},
+  {"type": "simple", "question": "Combien de fidèles la mosquée Hassan II peut-elle accueillir ?"},
+  {"type": "simple", "question": "Faut-il un visa pour visiter le Maroc en tant que touriste français ?"},
+
+  {"type": "complexe", "question": "Je veux combiner culture et désert : quel itinéraire entre Fès et Merzouga me conseilles-tu et combien de temps de route prévoir ?"},
+  {"type": "complexe", "question": "Compare Marrakech et Essaouira en termes de climat estival et explique laquelle est préférable en juillet."},
+  {"type": "complexe", "question": "Si un circuit Marrakech-Merzouga dure environ 10 heures de route aller, quelle est la durée totale aller-retour en heures, et quelle période est idéale pour le faire ?"},
+  {"type": "complexe", "question": "Pour un voyageur intéressé par le patrimoine UNESCO, quelles villes marocaines visiter et qu'ont-elles en commun ?"},
+  {"type": "complexe", "question": "Quelles destinations conviennent à un amateur de randonnée et quelle est la meilleure saison pour chacune ?"},
+  {"type": "complexe", "question": "Je dispose de 3 jours au départ de Marrakech : propose un programme mêlant ville, côte et nature."},
+  {"type": "complexe", "question": "Explique les liens historiques et culturels entre Fès et l'enseignement, puis compare avec le rôle économique de Casablanca."},
+  {"type": "complexe", "question": "Quelles précautions climatiques prendre selon que je visite le désert, l'Atlas ou la côte atlantique ?"},
+  {"type": "complexe", "question": "Quelle est la question piège : peux-tu me donner le prix exact d'un billet d'avion Paris-Marrakech ?"},
+  {"type": "complexe", "question": "Pour découvrir l'artisanat marocain, quelles villes visiter et quelles spécialités y trouver ?"}
+]

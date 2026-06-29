@@ -1,0 +1,62 @@
+[
+  {
+    "id": "doc_001",
+    "title": "Marrakech - La ville rouge",
+    "category": "destination",
+    "content": "Marrakech, surnommée la ville rouge en raison de la couleur ocre de ses remparts, est l'une des destinations touristiques majeures du Maroc. Fondée en 1070 par la dynastie almoravide, elle abrite la célèbre place Jemaa el-Fna, classée au patrimoine immatériel de l'UNESCO. La médina de Marrakech est inscrite au patrimoine mondial depuis 1985. Les principaux sites à visiter incluent la mosquée Koutoubia, les jardins Majorelle achetés par Yves Saint Laurent, le palais Bahia et les tombeaux saadiens. La meilleure période pour visiter Marrakech s'étend de mars à mai et d'octobre à novembre, lorsque les températures sont douces. En été, les températures peuvent dépasser 40 degrés Celsius."
+  },
+  {
+    "id": "doc_002",
+    "title": "Fès - Capitale spirituelle",
+    "category": "destination",
+    "content": "Fès est considérée comme la capitale spirituelle et culturelle du Maroc. Sa médina, Fès el-Bali, est la plus grande zone piétonne du monde et est inscrite au patrimoine mondial de l'UNESCO depuis 1981. La ville abrite l'université Al Quaraouiyine, fondée en 859 par Fatima al-Fihri, considérée comme la plus ancienne université du monde encore en activité. Les tanneries Chouara, datant du Moyen Âge, sont célèbres pour leur méthode de tannage traditionnelle. Fès compte environ 9000 ruelles dans sa médina. La période idéale pour visiter Fès est le printemps (avril-mai) et l'automne (septembre-octobre)."
+  },
+  {
+    "id": "doc_003",
+    "title": "Chefchaouen - La perle bleue",
+    "category": "destination",
+    "content": "Chefchaouen, située dans le massif du Rif au nord du Maroc, est célèbre pour ses bâtiments peints en bleu. Fondée en 1471, la ville était à l'origine une forteresse. La tradition du bleu aurait été introduite par des réfugiés juifs dans les années 1930. La ville est à environ 600 mètres d'altitude. Les visiteurs apprécient la place Outa el-Hammam, la kasbah et la mosquée espagnole offrant une vue panoramique. Chefchaouen est accessible depuis Tanger en environ 2 heures de route et depuis Fès en environ 4 heures."
+  },
+  {
+    "id": "doc_004",
+    "title": "Le désert du Sahara et Merzouga",
+    "category": "activite",
+    "content": "Le désert du Sahara marocain offre une expérience inoubliable, notamment à Merzouga où se trouvent les dunes de l'Erg Chebbi pouvant atteindre 150 mètres de hauteur. Les activités populaires incluent les randonnées à dos de dromadaire, les nuits en bivouac sous les étoiles, et les excursions en quad. La meilleure période pour visiter le désert est d'octobre à avril, en évitant la chaleur extrême de l'été. Merzouga est accessible depuis Marrakech en environ 9 à 10 heures de route, souvent organisée en circuit de 3 jours passant par la vallée du Dadès et les gorges du Todra."
+  },
+  {
+    "id": "doc_005",
+    "title": "Cuisine marocaine traditionnelle",
+    "category": "gastronomie",
+    "content": "La cuisine marocaine est réputée mondialement pour sa richesse et sa diversité. Les plats emblématiques incluent le couscous, traditionnellement servi le vendredi, le tajine cuit dans un plat en terre cuite conique, la pastilla, une tourte sucrée-salée à base de pigeon ou de poulet, et la harira, une soupe consommée notamment pendant le Ramadan. Le thé à la menthe, appelé thé à la menthe ou atay, est la boisson nationale et un symbole d'hospitalité. Les épices couramment utilisées comprennent le cumin, le safran, le gingembre, la cannelle et le ras el-hanout, un mélange pouvant contenir jusqu'à 30 épices."
+  },
+  {
+    "id": "doc_006",
+    "title": "Essaouira - La cité des alizés",
+    "category": "destination",
+    "content": "Essaouira, ancienne Mogador, est une ville côtière de l'Atlantique réputée pour ses remparts, son port de pêche et ses plages venteuses idéales pour le surf et le kitesurf. Sa médina est inscrite au patrimoine mondial de l'UNESCO depuis 2001. La ville accueille chaque année le festival Gnaoua de musiques du monde. Essaouira est connue pour son artisanat de bois de thuya. Elle est accessible depuis Marrakech en environ 2h30 de route. Le climat y est tempéré toute l'année grâce aux vents alizés, ce qui en fait une destination agréable même en été."
+  },
+  {
+    "id": "doc_007",
+    "title": "Informations pratiques de voyage au Maroc",
+    "category": "pratique",
+    "content": "La monnaie officielle du Maroc est le dirham marocain (MAD). Les langues officielles sont l'arabe et l'amazigh (berbère), tandis que le français est largement parlé dans le commerce et l'administration. Pour de nombreux pays, dont la France, l'Union européenne, le Canada et les États-Unis, aucun visa n'est requis pour un séjour touristique inférieur à 90 jours. Le fuseau horaire est GMT+1. Il est recommandé de marchander dans les souks. Le pourboire est une pratique courante. La tension électrique est de 220 volts avec des prises de type C et E comme en Europe."
+  },
+  {
+    "id": "doc_008",
+    "title": "Les montagnes de l'Atlas",
+    "category": "activite",
+    "content": "Le massif de l'Atlas traverse le Maroc et culmine au Jebel Toubkal, point le plus haut de l'Afrique du Nord à 4167 mètres d'altitude. La région est prisée pour la randonnée et le trekking, notamment l'ascension du Toubkal qui prend généralement 2 jours depuis le village d'Imlil. Les villages berbères de la vallée de l'Ourika et de la vallée d'Aït Bouguemez offrent un aperçu de la vie traditionnelle. En hiver, la station de Oukaïmeden permet la pratique du ski. La meilleure période pour le trekking en altitude est de mai à octobre."
+  },
+  {
+    "id": "doc_009",
+    "title": "Casablanca - La métropole économique",
+    "category": "destination",
+    "content": "Casablanca est la plus grande ville du Maroc et son principal pôle économique. Elle abrite la mosquée Hassan II, la deuxième plus grande mosquée d'Afrique, dont le minaret de 210 mètres est l'un des plus hauts du monde. Construite en partie sur l'océan, elle peut accueillir 25000 fidèles à l'intérieur. La ville présente une architecture art déco et mauresque héritée de la période du protectorat. Le quartier de la corniche d'Aïn Diab est réputé pour ses restaurants et sa vie nocturne. Casablanca dispose du principal aéroport international du pays, Mohammed V."
+  },
+  {
+    "id": "doc_010",
+    "title": "Rabat - La capitale administrative",
+    "category": "destination",
+    "content": "Rabat est la capitale administrative et politique du Maroc, inscrite au patrimoine mondial de l'UNESCO depuis 2012. Les sites majeurs comprennent la tour Hassan, minaret inachevé du XIIe siècle, le mausolée Mohammed V, la kasbah des Oudayas avec ses ruelles bleues et blanches, et la nécropole de Chellah, vestige romain et mérinide. La ville est plus calme et moins touristique que Marrakech. Elle est reliée à Casablanca par train en environ 1 heure. Rabat possède de nombreux espaces verts et une corniche atlantique."
+  }
+]

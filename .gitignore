@@ -1,0 +1,21 @@
+# Python virtual environment (rebuild: python3.12 -m venv .venv && pip install -r requirements.txt)
+.venv/
+venv/
+env/
+
+# Python bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Generated vector index (rebuild: python -m src.vectorstore)
+data/chroma_db/
+
+# OS / editor cruft
+.DS_Store
+*.swp
+.idea/
+.vscode/
+
+# Logs
+*.log
